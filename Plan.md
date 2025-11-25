@@ -7,6 +7,9 @@
 - In: Sin, Cos
 - Out: Value for operation(angle)
 
+### Given Constants
+- Increment LUT (arctan(1/2^i) for 0<=i<7)
+- pi?
 ### State Machine
 - 
 
