@@ -22,7 +22,7 @@
 ### Next (recursive) state
 - must check sign of (theta - z_i)
 > if +, x_i+1 = x_i - (y_i >> 1), y_i+1 = y_i + (x_i >> 1), z_i+1 = z_i + phi_i
-> if -, x_i+1 = x_i + (y_i >> 1), y_i+1 = y_i - (x_i >> 1), z_i+1 = z_i - phi_i
 
+> if -, x_i+1 = x_i + (y_i >> 1), y_i+1 = y_i - (x_i >> 1), z_i+1 = z_i - phi_i
 ## FFT
 - 
