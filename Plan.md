@@ -7,8 +7,8 @@
 - In: 1-bit code for Sin, Cos
 - Out: Value for operation(angle)
 ## Given Constants
-- Increment angle phi LUT for all phi_i = (arctan(1/2^i) for 0<=i<16)
-- k = product of all cos(phi_i) for 0<=i<16
+- Increment angle phi LUT for all phi_i = (arctan(1/2^i) for 0<=i<8) // changed from 16 precision because 16 is lowk overkill for our case, and decimal to binary converters shit themselves when dealing with values smaller than ~.01
+- k = product of all cos(phi_i) for 0<=i<8
 > k is the scaling factor used in final multiplication applied to x_f and y_f
 - pi?
 ## State Machine
